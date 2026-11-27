@@ -1,0 +1,4 @@
+[install]
+saveTextLockfile = true
+# Proteção de supply chain: ignora versões publicadas há menos de 24h.
+minimumReleaseAge = 86400
